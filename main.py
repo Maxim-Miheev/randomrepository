@@ -1,1 +1,2 @@
 print("mangust")
+print("new")
